@@ -1,0 +1,28 @@
+body {
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(#f3a2b9,#fff);
+  font-family:Arial;
+}
+
+.box {
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  width:90%;
+  max-width:330px;
+  box-shadow:0 0 15px rgba(14, 27, 27, 4.3);
+}
+
+button {
+  width:100%;
+  margin-top:15px;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#ff6f9c;
+  color:white;
+}

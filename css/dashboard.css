@@ -1,0 +1,178 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fcbedd, #fddddb);
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 15px;
+}
+
+h1 {
+  text-align: center;
+  color: #5a1f14;
+  font-family: 'Dancing Script', cursive;
+}
+
+.subtitle {
+  text-align: center;
+  color: #7a3a2a;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fcebf8;
+  border-radius: 14px;
+  border: solid rgb(0, 0, 0) 1px;
+  box-shadow: #7c1818 10px 4px 12px;
+  padding: 50px;
+  margin-bottom: 20px;
+  margin-top: 40px;
+  transition: box-shadow 0.3s ease;
+}
+.card:hover {
+  box-shadow: 0 12px 24px rgba(68, 33, 33, 0.2);
+  transition-property: height 3s;
+}
+h2 {
+  color: #000000;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-top: 18px;
+  color: #0972b8;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px dashed #ddd;
+}
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qty-controls button {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: none;
+  background: #ff6f9c;
+  color: white;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: bold;
+    cursor: pointer;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item input {
+  width: 65px;
+}
+
+/* .offer-box {
+  background: #fff6f2;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 15px;
+} */
+
+.total-box {
+  background:linear-gradient(135deg, #e0b8fa, #8618ec);
+  color: rgb(0, 0, 0);
+  padding: 15px;
+  border-radius: 14px;
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #e2bbfc, #8613f1);
+  color: rgb(0, 0, 0);
+  font-size: 17px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+}
+button:hover {
+  background: linear-gradient(135deg, #f18ca2, #ee4abd);
+  transition: background 0.3s ease;
+}
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+.history-btn {
+  /* width: 100%; */
+  text-align: center;
+  padding: 12px;
+  background: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+  border-radius: 14px;
+  font-size: 16px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.history-btn:hover {
+  background: linear-gradient(135deg, #f18ca2, #ee4abd);
+  color: white;
+}
+.menu-item span {
+  font-weight: bold;
+}
+label {
+  font-weight: bold;
+  text-align: left;
+  display: block;
+  margin-top: 10px;
+}
+.logo {
+  font-family: 'Great Vibes', cursive;
+  font-size: 64px;
+  font-weight: normal;
+  letter-spacing: 1px;
+  color: #1c1c1c;
+  white-space: nowrap;   /* keeps it in one straight line */
+  text-decoration: underline;
+}

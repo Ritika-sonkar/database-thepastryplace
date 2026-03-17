@@ -1,0 +1,49 @@
+body {
+  font-family:Arial;
+  padding:15px;
+  background:#fff5fa;
+}
+
+div {
+  background:white;
+  padding:10px;
+  margin-top:10px;
+  border-radius:10px;
+}
+#historyTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+#historyTable th,
+#historyTable td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+#historyTable th {
+  background: #1a78b6;
+  color: white;
+}
+
+#historyTable tr:nth-child(even) {
+  background: #f9e1ec;
+}
+
+#historyTable tr:nth-child(odd) {
+  background: #fdebf2;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ff6f9c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+}

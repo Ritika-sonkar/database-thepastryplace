@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Pastry Place</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link href="" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="logo">The Pastry Place</h1>
+
+  <div class="card">
+    <h2>Customer Details</h2>
+
+    <label>Customer Name</label>
+    <input id="customerName" placeholder="Customer Name">
+
+    <label>Phone Number</label>
+    <input id="phone" placeholder="Phone Number">
+
+    <label>Date of Birth</label>
+    <input id="dob" type="date">
+  </div>
+
+  <div class="card">
+    <h2>Order Items</h2>
+    <center>
+    <h3>No-Bake Cheesecakes</h3>
+    <div id="noBake"></div>
+    <hr>
+
+    <h3>Baked Cheesecakes</h3>
+    <div id="baked"></div>
+    <hr>
+
+    <h3>Tiramisu</h3>
+    <div id="tiramisu"></div>
+    <hr>
+
+    <h3>Brownies</h3>
+    <div id="brownies"></div>
+  </div>
+</center>
+  <div class="card">
+    <h2>Apply Discount</h2>
+    <select id="discount" onchange="calculateTotal()">
+      <option value="0">No Discount</option>
+      <option value="5">5% Discount</option>
+      <option value="10">10% Discount</option>
+      <option value="15">15% Discount</option>
+      <option value="20">20% Discount</option>
+    </select>
+  </div>
+
+  <div class="total-box">
+    Total ₹ <span id="total">0</span>
+  </div>
+
+  <button type="button" onclick="saveOrder()">Save Order</button>
+</div>
+
+<button class="history-btn" onclick="openHistory()">History</button>
+
+<script src="js/menu.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
